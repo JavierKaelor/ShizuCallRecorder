@@ -116,3 +116,11 @@ Because deterministic behavior of the application cannot be guaranteed, it is yo
    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kitsumed/ShizuCallRecorder&type=date&legend=top-left" />
    <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=kitsumed/ShizuCallRecorder&type=date&legend=top-left" />
  </picture>
+
+
+## ⏳ Maintenance
+This is a personal spare-time project.
+Response latency may be long. Critical bugs get priority.
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
