@@ -124,3 +124,10 @@ Response latency may be long. Critical bugs get priority.
 ## 📄 License
 ![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 [MIT](https://opensource.org/licenses/MIT)
+
+
+## ✨ Contributors
+Thanks to all people who contributed to this project!
+[![Contributors](https://contrib.rocks/image?repo=JavierKaelor/ShizuCallRecorder)](https://github.com/JavierKaelor/ShizuCallRecorder/graphs/contributors)
+## 📄 License
+MIT
